@@ -1,1 +1,1 @@
-![](https://slideplayer.com/slide/12100792/70/images/10/Gathering+Pertinent+Information.jpg)
+![Information Gathering Pertinent](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR50wlyE-bl0nsumoTeh7w7drKrPJh7idWES_yJcteZ624Ov6vZg1llUH-5nKcY9KEevw&usqp=CAU)
