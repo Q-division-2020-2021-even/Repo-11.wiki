@@ -1,1 +1,1 @@
-hi
+![](https://slideplayer.com/slide/12100792/70/images/10/Gathering+Pertinent+Information.jpg)
