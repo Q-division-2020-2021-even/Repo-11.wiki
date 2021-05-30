@@ -1,4 +1,4 @@
-### ### Task-Formulation of Problem Definition
+### Task-Formulation of Problem Definition
 
 |SL.NO|User| 
 |-----|------------|
