@@ -41,6 +41,19 @@
 |F5|Move-in the backward direction|X|
 |F6|The robot should make a beep sound after reaching the location.|X|
 
+# Task B2
+
+|Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function? Write O/F/C|
+|---------------------------------------|------------|---------------------------------------------------------------|
+|What is the capacity of the robot to carry the payload|Carries the load of 0.5KG(500 gms) |F|
+|What is the weight of the robot ?|3KG|C|
+|What are the dimensions of the robot?| 40* 40* 20 cms|C|
+|How fast can the robot move from one end to another end ?|Depends on the length of the rope|F|
+|What is the main objective of the robot ?|To carry the payload|F|F|
+|What happens when it is overloaded?|By using a lock system ,we coded the robot in such a way that it stops at it’s position.|F|
+|How many cycles does the robot complete  in a day?|20 Cycles (approx)|C|
+|What is the approx cost to develop the robot ?|3500 INR(approx)|C|
+
 
 
 
