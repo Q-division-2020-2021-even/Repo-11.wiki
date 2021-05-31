@@ -3,4 +3,29 @@
 |1|For what purpose should the robots be used?|To carry the payload.|F|
 |2|How many loads should the robot carry?|0.5 kg maximum|C
 |3|With what speed the robot should travel?|0.15meter/second|C
-|4|How should the robot movement be on a rope?|The robot has to move smoothly on rope.|F
+|4|How should the robot movement be on a rope?|The robot has to move smoothly on the rope.|F
+|5|How should the robot be?|Userfriendly.|O|
+|6| Is there any specific requirement needed for the robot? |The robot parts must be easily replaceable.|O|
+|7| How should the controlling system be in the robot? |It must be automatic.|O|
+|8| What is the intention of using the robot?|For horizontal climbing, Move-in forward direction, Move-in backward direction.|F,F,F|
+|9| How much time does the robot take to travel from point A to B?|It should take 30 sec to travel 2meter.|C|
+|10|Whether the robot must give any alert message after reaching the location?|The robot should make a beep sound after reaching the location.|F|
+
+
+|SLNo.|Objectives|Guide Reveiw|
+|-----|----------|-------------|
+|1|Userfriendly.|C4|
+|2|The robot parts must be easily replaceable.|C1|
+|3| It should be automatic.|C1|
+
+
+
+
+
+|SLNo.|Constraints|Guide Reveiw|
+|-----|----------|-------------|
+|1|.The robot should carry the load of 0.5 kg( maximum).|B2|
+|2|The robot should travel at a speed of 0.15meter/second.|B1|
+|3|It should take 30 sec to travel 2meter to travel from point A to point B.|B3|
+
+
