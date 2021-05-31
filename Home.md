@@ -2,7 +2,7 @@
 ***
  ## **_ROPE WALKING BOT_**
 ![robot](https://buyourobot.b-cdn.net/wp-content/uploads/edd/2021/01/3173_unit-robot_thumb_reflection.jpg)
-||Team members|Roll No.|
+|SLNo.|Team members|Roll No.|
 |-|-----------|--------|
 |1| Chaitanya S S| 1720|
 |2|Kartik Patil|1716|
