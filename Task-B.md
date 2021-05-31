@@ -1,3 +1,4 @@
+# Task B1
 |SL.no|Frame the question and ask your partner|Write Answer| Is the answer an objective, constraint of function? Write O/F/C
 |-----|-----|------------|---------------------------------------------|
 |1|For what purpose should the robots be used?|To carry the payload.|F|
@@ -54,7 +55,7 @@
 |How many cycles does the robot complete  in a day?|20 Cycles (approx)|C|
 |What is the approx cost to develop the robot ?|3500 INR(approx)|C|
 
-## Pick the answers for Objectives from the table 1 and add them here.
+### Pick the answers for Objectives from the table 1 and add them here.
 |Number|Objectives (Pick answers marked with O)|Guide Review|
 |------|---------------------------------------|------------|
 |1|We are using metal plates as a source of signal transmitting|C1|
@@ -64,7 +65,7 @@
 * C3- Objective is expressed as verbal statement. 
 * C4- Objective is written in its simplest form . It cannot be represented any simpler
 
-Pick the answers for constraints from the table 1 and add them here.
+### Pick the answers for constraints from the table 1 and add them here.
 |Number|constraints (Pick answers marked with C)|Guide Review|
 |------|----------------------------------------|------------|
 |1|20 Cycles (approx)|B1|
@@ -75,6 +76,21 @@ Pick the answers for constraints from the table 1 and add them here.
 * B1- Constraint is expressed in terms of a specific numerical value or checklist (yes/no choice)
 * B2- Constraint is framed such that it limits the design space.  
 * B3- Constraints are relevant to the selected user groups. 
+
+### Pick the answers for functions from the table 1 and add them here.
+|Number| functions(Pick answers marked with F)|Guide Review|
+|------|----------------------------------------|------------|
+|1|Carries the load of 0.5KG(500 gms) |C5|
+|2| Depends on the length of the rope|C1|
+|3| By using a lock system ,we coded the robot in such a way that it stops at it’s position.|C5|
+|4|To carry the payload|C2|
+
+
+* C1: The function is written such that it couples an action verb to a noun or object.
+* C2: The function depicts what the designed system is supposed to do
+* C3: The function depicts either the flow of energy, materials or information
+* C4: The function is written generically. Allows for choice of means to accomplish the function 
+* C5: The function is relevant to the selected user groups.
 
 
 
