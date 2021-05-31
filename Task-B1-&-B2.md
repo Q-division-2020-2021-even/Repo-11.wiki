@@ -24,8 +24,32 @@
 
 |SLNo.|Constraints|Guide Reveiw|
 |-----|----------|-------------|
-|1|.The robot should carry the load of 0.5 kg( maximum).|B2|
+|1|.The robot should carry a load of 0.5 kg( maximum).|B2|
 |2|The robot should travel at a speed of 0.15meter/second.|B1|
 |3|It should take 30 sec to travel 2meter to travel from point A to point B.|B3|
+
+
+
+
+
+|SLNo.|Functions|Guide Reveiw|
+|-----|----------|-------------|
+|F1|The robots are used to carry the payload.|C4|
+|F2| The robot has to move smoothly on the rope.|C2|
+|F3|It is used for horizontal climbing.|C3|
+|F4| Move-in forward direction.|C5|
+|F5|Move-in the backward direction|X|
+|F6|The robot should make a beep sound after reaching the location.|X|
+
+
+
+
+
+
+
+
+
+
+
 
 
