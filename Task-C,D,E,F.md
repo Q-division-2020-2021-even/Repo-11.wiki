@@ -30,12 +30,12 @@
 |8|Move in backward direction.|1|Unique|
 ## Task F: Combined Problem definition for both users
 Begin with Design a system for industrialists
+
 The robot should be userferiendly,it should be automatic and the robot parts must be easily replaceable ones.We are using metal plates as a source of signal transmitting 
 
-The robot should carry the load of 0.5 kg  (maximum).It should travel at a speed of 0.15meter/second. The robot have to  take 30 sec to travel 2meter to from point A to point B.Robot makes 20 loops/per day (approx),if the length of the rope is 2m in length.Dimensions of robot be like 40*40*20 cm .Maximum weight of the robot must be 3 kg
-The robot should cost around 3500INR(approx).
+The robot should carry the load of 0.5 kg  (maximum).It should travel at a speed of 0.15meter/second. The robot have to  take 30 sec to travel 2meter to from point A to point B.Robot makes 20 loops/per day (approx),if the length of the rope is 2m in length.Dimensions of robot be like (40)**(40)**(20) cm .Maximum weight of the robot must be 3 kg.The robot should cost around 3500INR(approx).
 
 
-The robots are used to carry the payload.They move horizontally,in forward and in backward direction.The robots move smoothly on the rope.They make a beep sound after reaching the location. By using a lock system ,we coded the robot in such a way that it stops at it’s position
+The robots are used to carry the payload.They move horizontally,in forward and in backward direction.The robots move smoothly on the rope.They make a beep sound after reaching the location. By using a lock system ,we coded the robot in such a way that it stops at it’s position.
 
 
