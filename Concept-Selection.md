@@ -1,0 +1,40 @@
+## PUGH CHART
+|DESIGN OBJECTIVES| WEIGHTS | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 |
+|-----------------|---------|----------|----------|----------|----------|
+| Safety | 9|-| ++ | Datum | + | 
+| Ease to use | 7 |-| +| Datum | + |
+|Rope walking| 8|-| +| Datum | -|
+|Carry load | 6|+| ++| Datum | +|
+|Portability | 6 |-| -| Datum| -|
+|Cost | 5 |+| -| Datum | -| 
+|Score(+)||11| 45| 0 | 22|
+|Score(-)| |-30|-11|0|-19|
+|Total||-19|34|0|3|
+
+## JUSTIFICATION 
+|DESIGN NO. | OBJECTIVES | SCORE ALLOCATION | JUSTIFICATION FOR THE SCORES |
+|-----------|------------|------------------|------------------------------|
+|1|Safety| -9 |As more sensors are used the radition can harm us.|
+||Ease to use| -7 |Use of flat surface and wheels make the robot heavier.|
+||Rope walking|-8|Walking on the rope using wheels is dificult|
+||Carry load|+6|Use of flat surface gives more surface area|
+||Space|-6|Use of sensors,wheels and flat surface occupies more space.|
+||Cost|+5|Expensive components are used.|
+|2.|Safety|+18|The components used are harmless |
+||Ease to use|+7|The components used are lighter.|
+||Rope walking|+8|Pulleys and use of four legged arm .|
+||Carry load|+12|Containers used have more surface area.|
+||Space|-6|Use of four legged arm and container requires more space .|
+||Cost|-5|No other expensive parts are used .|
+|3.|Safety|0|-|
+||Ease to use|0|-|
+||Rope walking|0|-|
+||Carry load|0|-|
+||Space|0|-|
+||Cost|0|-|
+|4.|Safety|+9|No harmful components are used  |
+||Ease to use|+7|Light weight components are used.|
+||Rope walking|-8|Use of two legged arms and wheels.|
+||Carry load|+6|Compared to use of net, cloth bag is efficient.|
+||Space|-6|Use of legs and wheels and speakers require more space.|
+||Cost|-5|No other expensive components are used.|
