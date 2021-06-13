@@ -55,7 +55,7 @@
 |---------------------------------------|------------|---------------------------------------------------------------|
 |What is the capacity of the robot to carry the payload|Carries the load of 0.5KG(500 gms) |F|
 |What is the weight of the robot ?|3KG|C|
-|What are the dimensions of the robot?| 40* 40* 20 cms|C|
+|What are the dimensions of the robot?| 40*40*20 cms|C|
 |How fast can the robot move from one end to another end ?|Depends on the length of the rope|F|
 |What is the main objective of the robot ?|To carry the payload|F|F|
 |What happens when it is overloaded?|By using a lock system ,we coded the robot in such a way that it stops at it’s position.|F|
