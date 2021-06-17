@@ -50,14 +50,14 @@
 |Stability.|Motor encoder sensor|4 Legged|Gyroscope|2 Legged|YES|
 
 
-## Concept Design_Sneha.A
+## Concept Design_Sneha.A:-
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-26-59.jpg)
 ## Concept Design_
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-27-15.jpg)
 ## Concept Design_
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-28-46.jpg)
 ## Concept Design_
-
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-29-30.jpg)
 
 
 
