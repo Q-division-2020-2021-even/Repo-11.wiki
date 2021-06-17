@@ -48,3 +48,10 @@
 |Move horizontally.|Wheels|Pulley|Streching arm|Combination of legs ang wheels|YES|
 |Indication of overload.|Buzzer|LED Light|LED display screen|Speakers|YES|
 |Stability.|Motor encoder sensor|4 Legged|Gyroscope|2 Legged|YES|
+
+
+## Concept Design_Sneha.A
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-26-59.jpg)
+## Concept Design_
+
+
