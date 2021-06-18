@@ -70,7 +70,7 @@
 
 ->Containers are used to carry the payload.
 
-->Use of 4 legged arm with curved tips nd with 4 pulleys.
+->Use of 4 legged arm with curved tips  with 4 pulleys.
 
 ->AA battery connected to double shaft DC motors used with battery holder.
 
