@@ -16,9 +16,9 @@
 |-----------|------------|------------------|------------------------------|
 |1|Safety| -9 |As more sensors are used the radiation can harm us.|
 ||Ease to use| -7 |Use of flat surface and wheels make the robot heavier.|
-||Rope walking|-8|Walking on the rope using wheels is dificult|
+||Rope walking|-8|Walking on the rope using wheels is difficult|
 ||Carry load|+6|Use of flat surface gives more surface area|
-||Space|-6|Use of sensors,wheels and flat surface occupies more space.|
+||Space|-6|Use of sensor, wheels and flat surface occupies more space.|
 ||Cost|+5|Expensive components are used.|
 |2.|Safety|+18|The components used are harmless |
 ||Ease to use|+7|The components used are lighter.|
@@ -38,3 +38,5 @@
 ||Carry load|+6|Compared to use of net, cloth bag is efficient.|
 ||Space|-6|Use of legs and wheels and speakers require more space.|
 ||Cost|-5|No other expensive components are used.|
+
+
