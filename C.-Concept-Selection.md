@@ -5,7 +5,7 @@
 | Ease to use | 7 |-| +| Datum | + |
 |Rope walking| 8|-| +| Datum | -|
 |Carry load | 6|+| ++| Datum | +|
-|Portability | 6 |-| -| Datum| -|
+|Space | 6 |-| -| Datum| -|
 |Cost | 5 |+| -| Datum | -| 
 |Score(+)||11| 45| 0 | 22|
 |Score(-)| |-30|-11|0|-19|
@@ -14,7 +14,7 @@
 ## JUSTIFICATION 
 |DESIGN NO. | OBJECTIVES | SCORE ALLOCATION | JUSTIFICATION FOR THE SCORES |
 |-----------|------------|------------------|------------------------------|
-|1|Safety| -9 |As more sensors are used the radition can harm us.|
+|1|Safety| -9 |As more sensors are used the radiation can harm us.|
 ||Ease to use| -7 |Use of flat surface and wheels make the robot heavier.|
 ||Rope walking|-8|Walking on the rope using wheels is dificult|
 ||Carry load|+6|Use of flat surface gives more surface area|
