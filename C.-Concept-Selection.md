@@ -1,4 +1,4 @@
-## ## PUGH CHART
+ ## PUGH CHART
 |DESIGN OBJECTIVES| WEIGHTS | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 |
 |-----------------|---------|----------|----------|----------|----------|
 | Safety | 9|-| ++ | Datum | + | 
@@ -39,6 +39,7 @@
 ||Space|-6|Use of legs and wheels and speakers require more space.|
 ||Cost|-5|No other expensive components are used.|
 ## SELECTED DESIGN.
+### DESIGN 2.
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-26-59.jpg)
 
 ->Ultra sonic sensors are used for sensing rope and it is also used to sense if any obstacle come in between shifting.
