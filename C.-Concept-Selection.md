@@ -15,16 +15,16 @@
 |DESIGN NO. | OBJECTIVES | SCORE ALLOCATION | JUSTIFICATION FOR THE SCORES |
 |-----------|------------|------------------|------------------------------|
 |1|Safety| -9 |As more sensors are used the radiation can harm us.|
-||Ease to use| -7 |Use of flat surface and wheels make the robot heavier.|
+||Ease to use| -7 |Use of flat surfaces and wheels make the robot heavier.|
 ||Rope walking|-8|Walking on the rope using wheels is difficult|
 ||Carry load|+6|Use of flat surface gives more surface area|
-||Space|-6|Use of sensor, wheels and flat surface occupies more space.|
+||Space|-6|Use of sensor, wheels, and flat surface occupies more space.|
 ||Cost|+5|Expensive components are used.|
 |2.|Safety|+18|The components used are harmless |
 ||Ease to use|+7|The components used are lighter.|
-||Rope walking|+8|Pulleys and use of four legged arm .|
+||Rope walking|+8|Pulleys and use of four-legged arm .|
 ||Carry load|+12|Containers used have more surface area.|
-||Space|-6|Use of four legged arm and container requires more space .|
+||Space|-6|Use of four-legged arms and container requires more space .|
 ||Cost|-5|No other expensive parts are used .|
 |3.|Safety|0|-|
 ||Ease to use|0|-|
@@ -34,8 +34,8 @@
 ||Cost|0|-|
 |4.|Safety|+9|No harmful components are used  |
 ||Ease to use|+7|Light weight components are used.|
-||Rope walking|-8|Use of two legged arms and wheels.|
-||Carry load|+6|Compared to use of net, cloth bag is efficient.|
+||Rope walking|-8|Use of two-legged arms and wheels.|
+||Carry load|+6|Compared to use of the net, cloth bag is efficient.|
 ||Space|-6|Use of legs and wheels and speakers require more space.|
 ||Cost|-5|No other expensive components are used.|
 ## SELECTED DESIGN.
@@ -46,9 +46,9 @@
 
 ->Containers are used to carry the payload.
 
-->Use of 4 legged arm with curved tips  with 4 pulleys.
+->Use of 4 legged arms with curved tips with 4 pulleys.
 
 ->AA battery connected to double shaft DC motors used with battery holder.
 
-->LED light is used for any kind of indication.
+->LED light is used for any kind of indication. (for e.g.  Overload or malfunction in electronic components)
 
