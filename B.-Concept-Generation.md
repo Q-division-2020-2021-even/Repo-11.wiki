@@ -50,14 +50,55 @@
 |Stability.|Motor encoder sensor|4 Legged|Gyroscope|2 Legged|YES|
 
 
-## Concept 2 Design_Sneha.Anchekar(1732):-
-![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-26-59.jpg)
+
 ## Concept 1 Design_Chaitanya S S(1720):-
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-27-15.jpg)
-## Concept 4 Design_Vijeta  Shetty(1747):-
-![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-28-46.jpg)
+
+->IR Sensors are used for sensing the rope.
+
+->Flat surface is used to carry the payload.
+
+->Wheels are used for walking on the rope.
+
+->Buzzers are used for any kind of indication.
+
+
+## Concept 2 Design_Sneha.Anchekar(1732):-
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-26-59.jpg)
+
+->Ultra sonic sensors are used for sensing rope and it is also used to sense if any obstacle come in between shifting.
+
+->Containers are used to carry the payload.
+
+->Use of 4 legged arm with curved tips nd with 4 pulleys.
+
+->AA battery connected to double shaft DC motors used with battery holder.
+
+->LED light is used for any kind of indication.
+
+ 
 ## Concept 3 Design_Kartik Patil(1716):-
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_18-51-55.jpg)
+
+->Proximity sensors are used for sensing the rope.
+
+->Net is used to carry the payload.
+
+->Self Locking system is used for grip on rope and gyroscope used for stability.
+
+->LED Screen display is used for any kind of indication.
+
+
+## Concept 4 Design_Vijeta  Shetty(1747):-
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-28-46.jpg)                                                              
+
+->Photoelectric sensors used for sensing the rope.                                                                                                                       
+
+->Cloth bag is used for carrying the payload.
+
+->2 Legged system used for walking on rope.
+
+->Applying hot glue gives grip and speaker are used for indication.
 
 
 
