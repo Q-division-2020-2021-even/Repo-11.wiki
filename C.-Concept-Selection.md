@@ -77,20 +77,20 @@
 	
 |Walking unit|Shifting unit|Indication unit|
 |------------|-------------|---------------|
-|Energy|||
-|Data|||
-|Material|||
+|Energy|YES|NO|
+|Data|YES|NO|
+|Material|NO|YES|
 
 |Shifting unit|Walking unit|Indication unit|
 |-------------|------------|---------------|
-|Energy|||
-|Data|||
-|Material|||
+|Energy|YES|NO|
+|Data|YES|NO|
+|Material|YES|YES|
 
 |Indication unit|Walking unit|Shifting unit|
 |---------------|------------|-------------|
-|Energy|||
-|Data|||
-|Material|||
+|Energy|NO|YES|
+|Data|YES|NO|
+|Material|NO|YES|
 
 
