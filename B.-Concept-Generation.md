@@ -64,8 +64,7 @@
 
 
 ## Concept 2 Design_Sneha.Anchekar(1732):-
-![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-17_16-26-59.jpg)
-
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-19_11-07-49.jpg)
 ->Ultra sonic sensors are used for sensing rope and it is also used to sense if any obstacle come in between shifting.
 
 ->Containers are used to carry the payload.
