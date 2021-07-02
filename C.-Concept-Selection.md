@@ -40,7 +40,6 @@
 ||Cost|-5|No other expensive components are used.|
 ## SELECTED DESIGN.
 ### DESIGN 2.
-![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/photo_2021-06-19_11-07-49.jpg)
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/FS.jpeg)
 ->Ultra sonic sensors are used for sensing rope and it is also used to sense if any obstacle come in between shifting.
 
