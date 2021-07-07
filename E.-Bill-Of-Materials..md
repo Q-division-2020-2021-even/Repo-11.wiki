@@ -8,10 +8,10 @@
 |5.      |         |                                        |Support dimensions-57mm*33mm.,thickness-10mm                      |    4             |
 |6.      |         |                                        |                      |                 |
 |7.      |         |                                        |                      |                 |
-|8.      |Hobby gear motor|                                        | For the movement of the arms                     |                 |
-|9.      |Arduino         |                                        |                      |                 |
+|8.      |Hobby gear motor|                                        | For the movement of the arms  |  2 |
+|9.      |Arduino         |                                        |  To program the function of the Rope Walking Bot   |  1               |
 |10.      |Micro servo motor|                                        |                      |                 |
-|11.      |LED light |                                        |                      |                 |
+|11.      |LED light |                                        |It is a means of indication for overload |  1               |
 |12.      |Ultrasonic sensor |                                        |                      |                 |
 |13.|AA Battery with battery holder||
 |14.|H bridge motor driver|
