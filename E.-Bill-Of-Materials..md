@@ -8,7 +8,7 @@
 |5.      |         |                                        |Support dimensions-57mm*33mm.,thickness-10mm                      |    4             |
 |6.      |         |                                        |                      |                 |
 |7.      |         |                                        |                      |                 |
-|8.      |Hobby gear motor|                                        |                      |                 |
+|8.      |Hobby gear motor|                                        | For the movement of the arms                     |                 |
 |9.      |Arduino         |                                        |                      |                 |
 |10.      |Micro servo motor|                                        |                      |                 |
 |11.      |LED light |                                        |                      |                 |
