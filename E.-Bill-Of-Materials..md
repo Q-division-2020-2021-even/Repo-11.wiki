@@ -12,7 +12,7 @@
 |9.      |Arduino         |                                        |  To program the function of the Rope Walking Bot   |  1               |
 |10.      |Micro servo motor|                                        |                      |                 |
 |11.      |LED light |                                        |It is a means of indication for overload |  1               |
-|12.      |Ultrasonic sensor |                                        |                      |                 |
+|12.      |Ultrasonic sensor |                                        | To sense the distance                     | 1                |
 |13.|AA Battery with battery holder||
 |14.|H bridge motor driver|
 |15.|Nuts and Bolts|
