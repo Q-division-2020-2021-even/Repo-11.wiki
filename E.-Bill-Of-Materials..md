@@ -10,7 +10,7 @@
 |7.      |    Body part 2     |  wood                   |  Dimension=200mm*100mm*60mm ,Thickness=10mm            |  1               |
 |8.      |Hobby gear motor|          -                              | For the movement of the arms  |  2 |
 |9.      |Arduino         |          -                              |  To program the function of the Rope Walking Bot   |  1               |
-|10.      |Micro servo motor|        -                                |                      |                 |1|
+|10.      |Micro servo motor|        -                |   Is used to actuate movements giving robotic arm its precise angle.|1|                                  
 |11.      |LED light |                -                        |It is a means of indication for overload |  1               |
 |12.      |Ultrasonic sensor |      -                                  | To sense the distance                     | 1                |
 |13.|AA Battery with battery holder|-|To supply power|1|
