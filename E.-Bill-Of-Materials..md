@@ -8,7 +8,7 @@
 |5.      |         |                                        |Support dimensions-57mm*33mm.,thickness-10mm.                      |    4             |
 |6.      | Body part 1       |  Wood       | Dimension= 200mm*100mm*100mm ,Thickness=10mm,hole dimension=10mm(diameter) .          | 1                |
 |7.      |    Body part 2     |  wood                   |  Dimension=200mm*100mm*60mm ,Thickness=10mm .           |  1               |
-|8.      |Hobby gear motor|          -                              | For the movement of the arms.  |  2 |
+|8.      |Hobby gear motor|          -                              |4.5V,140RPM- For the movement of the arms.  |  2 |
 |9.      |Arduino         |          -                              |  To program the function of the Rope Walking Bot.   |  1               |
 |10.      |Micro servo motor|        -                |   Is used to actuate movements giving robotic arm its precise angle.|1|                                  
 |11.      |LED light |                -                        |It is a means of indication for overload. |  1               |
