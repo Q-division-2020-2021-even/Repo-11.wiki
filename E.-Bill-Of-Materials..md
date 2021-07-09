@@ -4,7 +4,7 @@
 |1.     |Robotic arm | Acrylic sheets              |Wheel-Outer diameter-40mm.Hole(middle)-10mm.Hole(side)-5mm,thickness-6mm|4|
 |2.     |         |                                | Arm- Dimensions-150mm*20mm,thickness-3mm                      |          4       |
 |3.     |         |                                        |In between rod-length-90mm,semicircle radius-5mm,thickness-3mm             |     2            |
-|4.      |Container         | Steel                                  |Box Dimensions-(200mm)*(100mm)*(80mm),thickness-10mm  |   1              |
+|4.      |Container         | Steel                                  |Box Dimensions-200mm*100mm*80mm,thickness-10mm  |   1              |
 |5.      |         |                                        |Support dimensions-57mm*33mm.,thickness-10mm                      |    4             |
 |6.      | Body part 1       |  Wood       | Dimension= 200mm*100mm*100mm ,Thickness=10mm,hole dimension=10mm(diameter)           | 1                |
 |7.      |    Body part 2     |  wood                   |  Dimension=200mm*100mm*60mm ,Thickness=10mm            |  1               |
