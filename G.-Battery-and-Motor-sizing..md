@@ -4,7 +4,7 @@
 |1|Robotic arm-4|0.08496KG|3000mm^2|72000mm^3|
 |2|Extra bar-2|0.0138562KG|978.55mm^2|11742.6mm^3|
 |3|Wheels-4|0.20465KG|4634.45mm^2|222453.6mm^3|
-|4|Container-1|0.486KG|79524mm^2|62800mm^3|
+|4|Container-1|0.486KG|171212.978mm^2|683206.792mm^3|
 |5|Body of bot|0.559KG|(29685.8+26000)=55685.8mm^2|(698972+22800)=721772mm^3|
 
 Total mass of the bot is =1.34235kg
