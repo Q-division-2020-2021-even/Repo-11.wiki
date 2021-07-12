@@ -33,9 +33,9 @@
 
 | SL NO|PART NAME|MATERIALS WITH WHICH THE PART IS MADE OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|
 |------|---------|----------------------------------------|----------------------|-----------------|
-|1.     |Robotic arm | Acrylic sheets              |Wheel-Outer diameter-40mm.Hole(middle)-10mm.Hole(side)-5mm,thickness-6mm.|4|
-|2.     |         |                                | Arm- Dimensions-150mm*20mm,thickness-3mm .                     |          4       |
-|3.     |         |                                        |In between rod-length-90mm,semicircle radius-5mm,thickness-3mm.             |     2            |
+|1.     |Robotic arm | plastic              |Wheel-Outer diameter-40mm.Hole(middle)-10mm.Hole(side)-5mm,thickness-6mm.|4|
+|2.     |         |    Acrylic sheets                             | Arm- Dimensions-150mm*20mm,thickness-3mm .                     |          4       |
+|3.     |         |     Acrylic sheets                                     |In between rod-length-90mm,semicircle radius-5mm,thickness-3mm.             |     2            |
 
 ## Container
 | SL NO|PART NAME|MATERIALS WITH WHICH THE PART IS MADE OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|
