@@ -3,6 +3,9 @@
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Arms.png)
 
+## Dimensions
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Arm.jpeg)
+
 ## Shifting of objects- Container. (Sneha A_1732)
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Container.png)
