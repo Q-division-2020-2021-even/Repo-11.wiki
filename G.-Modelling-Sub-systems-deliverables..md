@@ -10,9 +10,15 @@
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Container.png)
 
+## Dimensions
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Container%202d.jpeg)
+
 ## Body of bot-Body Part (Chaitanya & Kartik)(1720,1716)
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Body%20Part.png)
+
+## Dimensions
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Body%20Part%202d.jpeg)
 
 
 # Sub System (Robotic Arms) Flow Chart
