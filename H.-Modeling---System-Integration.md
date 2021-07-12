@@ -8,10 +8,6 @@
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Side.png)
 
-## Side View(Opp Side)
-
-![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Side%202.png)
-
 ## Bottom View
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Bottom%20Veiw.png)
