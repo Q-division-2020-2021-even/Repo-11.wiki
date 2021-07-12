@@ -46,12 +46,12 @@
 ## Body Part 1
 | SL NO|PART NAME|MATERIALS WITH WHICH THE PART IS MADE OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|
 |------|-------------|--------|----------------------|-----------------|
-|6.    | Body part 1 |  Wood  | Dimension= 200mm*100mm*100mm ,Thickness=10mm,hole dimension=10mm(diameter) .          | 1                |
+|6.    | Body part 1 |  steel | Dimension= 200mm*100mm*100mm ,Thickness=10mm,hole dimension=10mm(diameter) .          | 1                |
 
 ## Body Part 2
 | SL NO|PART NAME|MATERIALS WITH WHICH THE PART IS MADE OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|
 |------|-------------|--------|----------------------|-----------------|
-|7.      |    Body part 2     |  wood                   |  Dimension=200mm*100mm*60mm ,Thickness=10mm .           |  1               |
+|7.      |    Body part 2     |  steel                  |  Dimension=200mm*100mm*60mm ,Thickness=10mm .           |  1               |
 |8.      |Hobby gear motor|          -                              |4.5V,140RPM- For the movement of the arms.  |  2 |
 |9.      |Arduino         |          Arduino Uno      |  To program the function of the Rope Walking Bot.   |  1               |
 |10.      |Micro servo motor|        -                |  180 degree- Is used to actuate movements giving the robotic arm its precise angle.|1|                                  
