@@ -1,5 +1,6 @@
 # Motor sizing-
 |SL NO|OBJECT|MASS(IN KG)|AREA(IN mm^2)|VOLUME(IN mm^3)|
+|-----|------|-----------|-------------|---------------|
 |1|Robotic arm*4||||
 |2|Extra bar*2||||
 |3|Wheels*4||||
