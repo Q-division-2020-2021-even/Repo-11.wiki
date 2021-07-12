@@ -28,3 +28,28 @@
 |2.     |         |                                | Arm- Dimensions-150mm*20mm,thickness-3mm .                     |          4       |
 |3.     |         |                                        |In between rod-length-90mm,semicircle radius-5mm,thickness-3mm.             |     2            |
 
+## Container
+| SL NO|PART NAME|MATERIALS WITH WHICH THE PART IS MADE OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|
+|------|---------|----------------------------------------|----------------------|-----------------|
+|4.      |Container         | Steel                                  |Box Dimensions-200mm*100mm*80mm,thickness-10mm . |   1              |
+|5.      |         |                                        |Support dimensions-57mm*33mm.,thickness-10mm.                      |    4             |
+
+## Body Part 1
+| SL NO|PART NAME|MATERIALS WITH WHICH THE PART IS MADE OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|
+|------|-------------|--------|----------------------|-----------------|
+|6.    | Body part 1 |  Wood  | Dimension= 200mm*100mm*100mm ,Thickness=10mm,hole dimension=10mm(diameter) .          | 1                |
+
+## Body Part 2
+| SL NO|PART NAME|MATERIALS WITH WHICH THE PART IS MADE OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|
+|------|-------------|--------|----------------------|-----------------|
+|7.      |    Body part 2     |  wood                   |  Dimension=200mm*100mm*60mm ,Thickness=10mm .           |  1               |
+|8.      |Hobby gear motor|          -                              |4.5V,140RPM- For the movement of the arms.  |  2 |
+|9.      |Arduino         |          Arduino Uno      |  To program the function of the Rope Walking Bot.   |  1               |
+|10.      |Micro servo motor|        -                |  180 degree- Is used to actuate movements giving the robotic arm its precise angle.|1|                                  
+|11.      |LED light |                -                 |It is a means of indication for overload. |  1               |
+|12.      |Ultrasonic sensor |      -                   | To sense the distance.                     | 1                |
+|13.|AA Battery with battery holder|-|To supply power.|1|
+|14.|H bridge motor driver|-|Switches the polarity of voltages used to make the robot move forward and backward.|1|
+
+
+
