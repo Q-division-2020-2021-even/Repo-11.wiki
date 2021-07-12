@@ -1,7 +1,14 @@
 # 1. Sub-system-wise 3D modeling.
-## Walking on rope- Robotic arm.
+# Walking on a rope- Robotic arm. (Vijeta Shetty_1742)
+
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/arms%20CD.png)
+
+# Shifting of objects- Container. (Sneha A_1732)
+
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Container.png)
+
+# Body of bot-Body Part (Chaitanya & Kartik)(1720,1716)
+
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Body%20part%20CD.png)
 
 
-## Shifting of objects- Container.
-##  Body of bot-Body part 1.
-# Subsystem wise flow chart-
