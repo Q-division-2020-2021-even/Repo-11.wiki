@@ -1,5 +1,5 @@
 # 1. Sub-system-wise 3D modeling.
-## Walking on a rope- Robotic arm. (Vijeta Shetty_1742)
+## Walking on a rope- Robotic arm. (Vijeta Shetty_1747)
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/Arms.png)
 
