@@ -39,7 +39,7 @@
 ## Container
 | SL NO|PART NAME|MATERIALS WITH WHICH THE PART IS MADE OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|
 |------|---------|----------------------------------------|----------------------|-----------------|
-|4.      |Container         | Steel                                  |Box Dimensions-200mm*100mm*80mm,thickness-10mm . |   1              |
+|4.      |Container         | Steel                                  |Box Dimensions-160mm*90mm*70mm,thickness-5mm . |   1              |
 |5.      |         |                                        |Support dimensions-57mm*33mm.,thickness-10mm.                      |    4             |
 
 ## Body Part 1
