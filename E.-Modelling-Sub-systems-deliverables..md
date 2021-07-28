@@ -51,7 +51,7 @@
 | SL NO|PART NAME|MATERIALS WITH WHICH THE PART IS MADE OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|
 |------|-------------|--------|----------------------|-----------------|
 |7.      |    Body part 2     |  wood                |  Dimension=200mm*100mm*60mm ,Thickness=10mm .           |  1               |
-|8.      |Hobby gear motor|          -                              |4.5V,140RPM- For the movement of the arms.  |  2 |
+|8.      |Hobby gear motor|          -                              |12V,30RPM- For the movement of the arms.  |  2 |
 |9.      |Arduino         |          Arduino Uno      |  To program the function of the Rope Walking Bot.   |  1               |                                 
 |10.      |LED light |                -                 |It is a means of indication for overload. |  1               |
 |11.      |Ultrasonic sensor |      -                   | To sense the distance.                     | 1                |
