@@ -35,3 +35,6 @@
 |13.|H bridge motor driver|-|Switches the polarity of voltages used to make robot move forward and backward.|1|
 |14.|Nuts and Bolts|Iron|Used to fix parts.|8-10|
 |15.|Shafts|Iron|Attach DC Motor to the body.|2-4|
+|14.|Breadboard|-|For making connection.|2|
+|15.|IR Sensor|-|For sensing the obstacle.|1|
+
