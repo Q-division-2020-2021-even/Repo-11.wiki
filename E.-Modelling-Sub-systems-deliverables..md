@@ -57,6 +57,8 @@
 |11.      |Ultrasonic sensor |      -                   | To sense the distance.                     | 1                |
 |12.|AA Battery with battery holder|-|To supply power.|1|
 |13.|H bridge motor driver|-|Switches the polarity of voltages used to make the robot move forward and backward.|1|
+|14.|Breadboard|-|For making connection|2|
+|15.|IR Sensor|-|For sensing the obstacle|1|
 
 
 
