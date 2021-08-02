@@ -13,7 +13,7 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/FS%201.png)
 
 # Circuit Diagram
-![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/CD.png)
+![](https://github.com/Q-division-2020-2021-even/Repo-11/blob/main/WhatsApp%20Image%202021-08-02%20at%202.05.35%20PM%20(1).jpeg)
 
 #BoM
 
